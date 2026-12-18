@@ -1,12 +1,12 @@
 {
-  "version": "0.4.163",
+  "version": "0.4.164",
   "image": "technochris1/opensourcealarmmanagementsystem",
-  "image_digest": "sha256:b5117d6267ee8ba2c624a1718269a61e648ed76ab060e8deac6d428a82dfe5c0",
-  "tools_image_digest": "sha256:5e6a80a74bad3f632a8686feba181c1ed39834a64e441669ba1e3f584651c205",
+  "image_digest": "sha256:4028caca4591922d7ed417696565a62005f9ab64eeb832dba6430732b741ffa6",
+  "tools_image_digest": "sha256:5d9d26e577d6cce1693bb115b25d9f52c1b979cbbfe637acf55ad645debda3cc",
   "channel": "development",
   "schema_revision": "0031_mobile_join_settings",
-  "release_notes": "Application release 0.4.163.",
-  "published_at": "2026-12-01T05:35:41.696766+00:00",
+  "release_notes": "Application release 0.4.164.",
+  "published_at": "2026-12-18T20:19:03.863046+00:00",
   "manifest_url": "https://raw.githubusercontent.com/technochris1/alarm-management-installer/main/development-release.json",
-  "source_commit": "81254e6ad771dac2746caea33ea0dae34b66c8f2"
+  "source_commit": "dd3ee42d33e6850001a759267b700bf737869d5d"
 }
